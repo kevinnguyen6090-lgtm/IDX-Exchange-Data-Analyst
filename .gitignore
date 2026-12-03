@@ -1,5 +1,12 @@
 *.csv
+*.twb
+*.twbx
+*.twbr
+*.hyper
+*.tde
 data/
 .vscode/
-__pycache__/eda_plots/
+__pycache__/
+eda_plots/
 school_district_data/
+week7_data_quality_report.txt
