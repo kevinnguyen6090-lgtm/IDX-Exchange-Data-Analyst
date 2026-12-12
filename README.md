@@ -40,6 +40,15 @@ This repository contains data analysis work completed during my Data Analyst Int
 - Created geographic and property subtype filters.
 - Designed dashboards for residential market trends and competitive intelligence.
 
+### Weeks 11-12 - Market Intelligence and Final Presentation
+- Conducted residential market analysis for Orange County, California.
+- Evaluated median home prices, days on market, and pricing trends.
+- Compared transaction activity across comparable annual periods.
+- Analyzed listing agent and brokerage performance.
+- Completed a one-page Market Intelligence Report.
+- Finalized both interactive Tableau dashboards.
+- Prepared the final presentation script.
+
 ## Tableau Dashboards
 
 ### Market Analysis
@@ -79,10 +88,11 @@ This repository contains data analysis work completed during my Data Analyst Int
 | `week7_outlier_detection.py` | Outlier detection and data quality |
 | `week8_tableau_prep.py` | Market analysis dashboard data preparation |
 | `week8_competitive_prep.py` | Competitive analysis dashboard data preparation |
+| `week11_12_market_report.py` | Final market intelligence analysis and reporting |
 
 ## Data Confidentiality
 
-The MLS datasets used in this project are confidential and are not included in this repository. Raw datasets, processed datasets, and Tableau workbooks containing underlying MLS data are excluded from public distribution.
+The MLS datasets used in this project are confidential and are not included in this repository. Raw datasets, processed datasets, Tableau workbooks, and reports containing confidential MLS information are excluded from this GitHub repository.
 
 ## Project Status
 
@@ -92,4 +102,8 @@ The MLS datasets used in this project are confidential and are not included in t
 - [x] Week 6 - Feature Engineering
 - [x] Week 7 - Outlier Detection
 - [x] Weeks 8-10 - Tableau Dashboard Development
-- [ ] Weeks 11-12 - Market Intelligence Report and Final Presentation
+- [x] Weeks 11-12 - Market Intelligence Report
+- [x] Weeks 11-12 - Final Dashboard Preparation
+- [x] Weeks 11-12 - Presentation Script
+- [ ] Weeks 11-12 - Final Presentation Recording
+- [ ] Final Submission
