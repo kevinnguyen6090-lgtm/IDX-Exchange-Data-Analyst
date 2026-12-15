@@ -105,5 +105,5 @@ The MLS datasets used in this project are confidential and are not included in t
 - [x] Weeks 11-12 - Market Intelligence Report
 - [x] Weeks 11-12 - Final Dashboard Preparation
 - [x] Weeks 11-12 - Presentation Script
-- [ ] Weeks 11-12 - Final Presentation Recording
-- [ ] Final Submission
+- [x] Weeks 11-12 - Final Presentation Recording
+- [x] Final Submission
